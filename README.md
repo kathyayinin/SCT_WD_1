@@ -1,2 +1,3 @@
 # SCT_WD_1
 SkillCraft Technology Web Development Internship - Task 1 Responsive Landing Page using HTML, CSS and JavaScript.
+GitHub Pages rebuild test
